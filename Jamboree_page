@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Fund me page Laurens</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welkom, dit is de website van Laurens. Hier kan je mij helpen om geld op te halen voor de world jamboree.</h1>
+
+    <p>
+        Wat is de world jamboree?
+        De world jamboree is een scouting kamp dat eens in de 4 jaar word gehouden, deze keer is het in polen.
+        Op het kamp komen rond de 40.000 scouts van over de hele wereld samen om er een onvergetelijk kamp van te maken.
+        Een scout die meegaat moet tussen de 14 en 17 jaar oud zijn, het is letterlijk een "once in a lifetime" kamp omdat je maar een keer de kans hebt om mee te gaan.
+        Ik zit in de groep "lakenvelder", met mijn groep heb ik ook eerst nog een paar kennismaking-kampen.
+        Maar aan zo iets leuks zit ook een prijskaartje, dus daarom deze pagina om wat geld binnen te halen.
+    </p>
+
+    <p>
+        Nog een stukje tekst? Geen probleem!
+    </p>
+
+</body>
+</html>
